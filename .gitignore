@@ -1,0 +1,15 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+npm-debug.log*
+*.log
+*-ui-check.png
+/uploads/
+server/uploads/*
+!server/uploads/.gitkeep
+!server/uploads/resumes/
+server/uploads/resumes/*
+!server/uploads/resumes/.gitkeep
+.DS_Store
